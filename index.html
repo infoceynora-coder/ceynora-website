@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#21170f">
+<title>CEYNORA | The Taste of Nature, Preserved for You</title>
+<meta name="description" content="Ceynora – ස්වභාවික පලතුරු, එළවළු, ඖෂධීය පැළෑටි සහ කුළුබඩු නිෂ්පාදන.">
+<style>
+:root{--ink:#21170f;--brown:#392719;--gold:#d9a83e;--cream:#f7f0e4;--muted:#c9bba7;--leaf:#78845a}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Sinhala","Iskoola Pota",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(33,23,15,.96);color:#fff;border-bottom:1px solid #ffffff20;backdrop-filter:blur(12px)}
+.nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;letter-spacing:2px;font-size:22px;color:var(--gold);font-weight:700}.brand img{width:54px;height:54px;object-fit:contain;border-radius:50%;background:#fff}.brand small{display:block;font:9px system-ui;letter-spacing:1.2px;color:#e9dfcf}.links{display:flex;gap:25px;font-size:14px;color:#eee}.links a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;padding:8px 11px;border-radius:8px}
+.hero{background:radial-gradient(ellipse at 72% 45%,#72502b 0,#382719 34%,#21170f 75%);color:white;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #d9a83e40;border-radius:50%;right:-110px;top:20px;box-shadow:0 0 0 35px #d9a83e0b,0 0 0 75px #d9a83e08}
+.hero-grid{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:35px;padding:65px 0;position:relative;z-index:1}
+.kicker{color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:700;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:clamp(48px,7vw,78px);line-height:1.02;margin:15px 0}.hero h1 span{color:var(--gold)}.hero p{max-width:520px;color:#e2d7c8;font-size:17px}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;border-radius:30px;padding:12px 22px;font-weight:700;font-size:14px}.primary{background:var(--gold);color:#21170f}.outline{border:1px solid #ffffff70;color:white}.hero-art{height:410px;display:grid;place-items:center;position:relative}.plate{width:min(360px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#e6c987 0 35%,#c89b4b 36% 38%,#eee0bd 39% 48%,#9a6a35 49% 51%,#392719 52%);box-shadow:0 28px 70px #0008;display:grid;place-items:center;transform:rotate(-9deg)}.food{font-size:95px;filter:drop-shadow(0 8px 6px #49301688);letter-spacing:-15px}.orbit{position:absolute;color:var(--gold);border:1px solid #d9a83e88;border-radius:50%;width:410px;height:410px;transform:rotate(24deg)}.orbit:before,.orbit:after{content:"✦";position:absolute;color:var(--gold);font-size:25px}.orbit:before{top:15px;left:65px}.orbit:after{bottom:35px;right:25px}
+section{padding:82px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.eyebrow{color:#9a6c25;font-size:12px;letter-spacing:2.5px;font-weight:800}.section-head h2{font:clamp(32px,4vw,44px) Georgia,serif;margin:8px 0 10px}.section-head p{color:#756657;margin:0}
+.products{background:#fffaf2}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:white;border:1px solid #eadfce;border-radius:17px;overflow:hidden;transition:.25s;box-shadow:0 8px 24px #3827190a}.card:hover{transform:translateY(-5px);box-shadow:0 16px 32px #38271916}.visual{height:175px;display:grid;place-items:center;font-size:65px;background:linear-gradient(135deg,#eee0c5,#d7b77d)}.card:nth-child(2) .visual{background:linear-gradient(135deg,#e5dfbd,#aeb77e)}.card:nth-child(3) .visual{background:linear-gradient(135deg,#e9d1a6,#b77a42)}.card:nth-child(4) .visual{background:linear-gradient(135deg,#e6c9a4,#8b6b48)}.card-body{padding:18px}.card h3{margin:0 0 7px;font-size:18px}.card p{margin:0;color:#77695a;font-size:13px}
+.about{background:var(--ink);color:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-visual{min-height:360px;border-radius:20px;background:linear-gradient(145deg,#604326,#2a1d13);display:grid;place-items:center;border:1px solid #d9a83e55;position:relative;overflow:hidden}.about-visual:before{content:"";position:absolute;width:260px;height:260px;border:1px solid #d9a83e66;border-radius:50%;box-shadow:0 0 0 25px #d9a83e0b,0 0 0 55px #d9a83e08}.about-visual span{font-size:100px;z-index:1}.about h2{font:42px Georgia,serif;margin:8px 0 15px}.about p{color:#d4c5b2}.ticks{display:grid;gap:10px;margin-top:22px;color:#f1dfbd}.ticks div:before{content:"✓";color:var(--gold);font-weight:900;margin-right:10px}
+.promise{background:#eee4d4}.promise-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.promise-item{text-align:center;padding:25px 18px;border:1px solid #d9c9b3;border-radius:15px;background:#f9f4eb}.promise-item b{display:block;font-size:17px;margin:8px 0}.promise-item span{font-size:30px}.promise-item p{font-size:13px;color:#77695a;margin:0}
+.contact{background:#fffaf2}.contact-box{background:linear-gradient(120deg,#382719,#21170f);border-radius:22px;padding:42px;color:white;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact-box h2{font:36px Georgia,serif;margin:0 0 8px}.contact-box p{margin:0;color:#d9cbb8}
+.wa-float{position:fixed;right:18px;bottom:20px;z-index:8;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;font-size:30px;box-shadow:0 6px 22px #0004}footer{background:#17100b;color:#c9bba7;padding:30px 0}.foot{display:flex;align-items:center;justify-content:space-between;gap:15px}.foot .brand{font-size:20px}.copyright{font-size:12px}
+@media(max-width:800px){.links{display:none;position:absolute;top:74px;left:0;right:0;background:#21170f;padding:18px 4%;flex-direction:column;gap:13px}.links.open{display:flex}.menu{display:block}.hero-grid{grid-template-columns:1fr;text-align:center;padding:55px 0 35px}.hero p{margin:auto}.actions{justify-content:center}.hero-art{height:300px}.plate{width:260px}.orbit{width:300px;height:300px}.food{font-size:70px}.cards{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:30px}.about-visual{min-height:260px}.promise-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}.foot{flex-direction:column;text-align:center}}
+@media(max-width:460px){.cards{grid-template-columns:1fr}.visual{height:150px}.hero h1{font-size:52px}.contact-box{padding:28px}.contact-box h2{font-size:29px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#"><img src="logo.jpg" alt="Ceynora logo"><span>CEYNORA<small>THE TASTE OF NATURE</small></span></a>
+<nav class="links" id="links"><a href="#home">මුල් පිටුව</a><a href="#products">අපේ නිෂ්පාදන</a><a href="#about">අපි ගැන</a><a href="#contact">සම්බන්ධ වන්න</a></nav>
+<button class="menu" aria-label="Open menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+<div><div class="kicker">NATURAL • SIMPLE • DELICIOUS</div><h1>ස්වභාවයේ<br><span>රසය</span> රැකගමු.</h1><p>පලතුරු, එළවළු, ඖෂධීය පැළෑටි සහ කුළුබඩු — ස්වභාවික රසයත් ගුණයත් ඔබ වෙත සමීප කරන Ceynora.</p><div class="actions"><a class="btn primary" href="#products">නිෂ්පාදන බලන්න</a><a class="btn outline" href="#contact">අප හා සම්බන්ධ වන්න</a></div></div>
+<div class="hero-art"><div class="orbit"></div><div class="plate"><div class="food">🍊 🍓<br>🥭 🌿</div></div></div>
+</div></section>
+<section class="products" id="products"><div class="wrap"><div class="section-head"><div class="eyebrow">OUR COLLECTION</div><h2>අපේ නිෂ්පාදන</h2><p>ස්වභාවික අමුද්‍රව්‍යවල රසය විවිධ ආකාරයෙන් රසවිඳින්න.</p></div>
+<div class="cards">
+<article class="card"><div class="visual">🍍🍌</div><div class="card-body"><h3>වියළි පලතුරු</h3><p>පලතුරුවල ස්වභාවික රසය රැකගත් රසවත් තේරීම්.</p></div></article>
+<article class="card"><div class="visual">🥕🥬</div><div class="card-body"><h3>වියළි එළවළු</h3><p>ඔබේ ආහාරවලට පහසුවෙන් එක්කරගත හැකි තේරීම්.</p></div></article>
+<article class="card"><div class="visual">🌿🍃</div><div class="card-body"><h3>ඖෂධීය පැළෑටි</h3><p>ස්වභාවයේ සුවඳ සහ රසය සමඟ තෝරාගත් පැළෑටි.</p></div></article>
+<article class="card"><div class="visual">🌶️🫚</div><div class="card-body"><h3>කුළුබඩු</h3><p>ඔබේ ආහාරයට රසය එක්කරන සුවඳවත් කුළුබඩු.</p></div></article>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid"><div class="about-visual"><span>🌱</span></div><div><div class="eyebrow">ABOUT CEYNORA</div><h2>ස්වභාවිකත්වයට<br>ආදරයෙන්.</h2><p>Ceynora හි අපගේ අරමුණ වන්නේ ස්වභාවික අමුද්‍රව්‍යවල රසය ඔබට සමීප කිරීමයි. පලතුරු, එළවළු, පැළෑටි සහ කුළුබඩු ආශ්‍රිත නිෂ්පාදන හරහා සරල, රසවත් අත්දැකීමක් ඔබ වෙත ගෙන එන්නෙමු.</p><div class="ticks"><div>ස්වභාවික අමුද්‍රව්‍ය කෙරෙහි අවධානය</div><div>තෝරාගත් නිෂ්පාදන එකතුව</div><div>රසය සහ ගුණාත්මකභාවය පිළිබඳ කැපවීම</div></div></div></div></section>
+<section class="promise"><div class="wrap"><div class="section-head"><div class="eyebrow">THE CEYNORA PROMISE</div><h2>ස්වභාවයෙන් ඔබ වෙත</h2><p>අපගේ සෑම නිෂ්පාදනයකම ස්වභාවිකත්වයට මුල් තැනක්.</p></div><div class="promise-grid">
+<div class="promise-item"><span>🌾</span><b>ස්වභාවිකත්වය</b><p>ස්වභාවික අමුද්‍රව්‍ය මූලික කරගත් තේරීම්.</p></div>
+<div class="promise-item"><span>✨</span><b>ගුණාත්මකභාවය</b><p>නිෂ්පාදන තේරීමේදී සැලකිල්ල සහ කැපවීම.</p></div>
+<div class="promise-item"><span>❤️</span><b>ආදරයෙන් සකස් කළ</b><p>ඔබේ දෛනික ජීවිතයට රසවත් එකතු කිරීමක්.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-box"><div><div class="eyebrow">LET'S CONNECT</div><h2>Ceynora සමඟ සම්බන්ධ වන්න.</h2><p>නිෂ්පාදන සහ ඇණවුම් පිළිබඳ වැඩි විස්තර සඳහා අප හා සම්බන්ධ වන්න.</p></div><a class="btn primary" href="https://wa.me/94743391735?text=Hello%20Ceynora%2C%20I%20would%20like%20to%20know%20more%20about%20your%20products." target="_blank" rel="noopener">WhatsApp හරහා විමසන්න ↗</a></div></div></section>
+</main>
+<a class="wa-float" href="https://wa.me/94743391735?text=Hello%20Ceynora" target="_blank" rel="noopener" aria-label="Chat with Ceynora on WhatsApp">☏</a>
+<footer><div class="wrap foot"><div class="brand"><img src="logo.jpg" alt="Ceynora logo"><span>CEYNORA<small>THE TASTE OF NATURE</small></span></div><div class="copyright">The Taste of Nature, Preserved for You · © 2026 Ceynora</div></div></footer>
+</body></html>
